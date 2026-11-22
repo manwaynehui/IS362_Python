@@ -5,3 +5,4 @@ seaborn
 sqlalchemy
 requests
 python-dotenv
+ucimlrepo
